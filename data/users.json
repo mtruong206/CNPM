@@ -1,0 +1,20 @@
+[
+    {
+        "username": "admin",
+        "password": "123",
+        "role": "admin",
+        "reader_id": null
+    },
+    {
+        "username": "Kim",
+        "password": "123",
+        "role": "librarian",
+        "reader_id": null
+    },
+    {
+        "username": "Duy",
+        "password": "123",
+        "role": "reader",
+        "reader_id": "R001"
+    }
+]

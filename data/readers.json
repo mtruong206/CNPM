@@ -1,0 +1,26 @@
+[
+    {
+        "reader_id": "R001",
+        "name": "Tung",
+        "email": "ntd@gmail.com",
+        "borrowed_books": [],
+        "history": [
+            {
+                "action": "borrow",
+                "book_id": "B002",
+                "due_date": "2025-12-08"
+            },
+            {
+                "action": "renew",
+                "book_id": "B002",
+                "new_due": "2025-12-15"
+            },
+            {
+                "action": "return",
+                "book_id": "B002",
+                "return_date": "2025-11-24",
+                "fine": 0.0
+            }
+        ]
+    }
+]

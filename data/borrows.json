@@ -1,0 +1,13 @@
+[
+    {
+        "slip_id": "S00001",
+        "reader_id": "R001",
+        "book_id": "B002",
+        "borrow_date": "2025-11-24",
+        "due_date": "2025-12-15",
+        "returned": true,
+        "return_date": "2025-11-24",
+        "fine": 0.0,
+        "paid": false
+    }
+]

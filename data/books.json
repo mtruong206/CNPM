@@ -1,0 +1,38 @@
+[
+    {
+        "id": "B001",
+        "title": "Python Programming",
+        "author": "John Doe",
+        "publisher": "TechPub",
+        "year": 2020,
+        "category": "General",
+        "description": "",
+        "quantity": 3,
+        "available": 3,
+        "status": "Available"
+    },
+    {
+        "id": "B002",
+        "title": "Data Structures",
+        "author": "Jane Roe",
+        "publisher": "UniPress",
+        "year": 2018,
+        "category": "General",
+        "description": "",
+        "quantity": 2,
+        "available": 2,
+        "status": "Available"
+    },
+    {
+        "id": "B003",
+        "title": "Software Engineer",
+        "author": "CNTT",
+        "publisher": "Tech",
+        "year": "2015",
+        "category": "General",
+        "description": "",
+        "quantity": 1,
+        "available": 1,
+        "status": "Available"
+    }
+]
